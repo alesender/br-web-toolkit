@@ -1,0 +1,40 @@
+{
+  "name": "br-web-toolkit",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript utilities for Brazilian web integrations: Pix BR Code payloads, CPF/CNPJ validation (including 2026 alphanumeric CNPJ), and Web Crypto webhook verification.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "pix",
+    "brcode",
+    "cpf",
+    "cnpj",
+    "alphanumeric-cnpj",
+    "webhook",
+    "brazil",
+    "typescript"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
